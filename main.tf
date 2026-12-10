@@ -249,6 +249,7 @@ resource "azurerm_linux_virtual_machine" "imported" {
       admin_password,
       admin_ssh_key,
       disable_password_authentication,
+      source_image_reference,
     ]
   }
 

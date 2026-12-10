@@ -275,6 +275,7 @@ variable "data_disks" {
     network_access_policy         = optional(string)
     public_network_access_enabled = optional(bool)
     tags                          = optional(map(string), {})
+    resource_group_name_override  = optional(string, null)
   }))
   validation {
     condition     = length([for v in var.data_disks : v.lun]) == length(distinct([for v in var.data_disks : v.lun]))

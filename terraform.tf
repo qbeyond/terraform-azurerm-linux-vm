@@ -7,7 +7,7 @@ terraform {
     }
     azapi = {
       source  = "Azure/azapi"
-      version = ">= 2.7"
+      version = ">= 1.15.0"
     }
   }
 }
